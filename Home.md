@@ -22,7 +22,7 @@ Asma Alromaih - 260683238
 
 Diana Serra - 260663600 - <a href=" "> https://www.linkedin.com/in/diana-serra/ </a>
 
-Ilana Haddad - 260687661 - <a href=" ">https://www.linkedin.com/in/ilana-haddad-0b7156115/</a>
+Ilana Haddad - 260687661 - <a href=" ">https://www.linkedin.com/in/ilana-haddad/</a>
 
 Jessica Udo - 260627159 - <a href=" "> https://www.linkedin.com/in/jessicaudo/ </a>
 
